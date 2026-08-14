@@ -1,0 +1,6 @@
+{
+  "name": "Patrón Tequila",
+  "description": "Una experiencia digital de lujo contemporáneo mexicano de Patrón Tequila, el espíritu de Jalisco servido con intención.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
